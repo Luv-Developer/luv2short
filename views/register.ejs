@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToShort - Register</title>
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/register.css">
+    <link rel = "icon" type = "image/icon" href = "/images/url.png">
+</head>
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+    
+    <div class="container">
+        <div class="card">
+            <div class="logo">
+                <h1>Luv<span>ToShort</span></h1>
+            </div>
+            
+            <form action = "/register" method = "post" id="registerForm">
+                <div class="input-group">
+                    <input name = "username" type="text" class="input-field" placeholder="Username" required>
+                    <i class="input-icon">👤</i>
+                </div>
+                
+                <div class="input-group">
+                    <input name = "email" type="email" class="input-field" placeholder="Email" required>
+                    <i class="input-icon">✉️</i>
+                </div>
+                
+                <div class="input-group">
+                    <input name = "password" type="password" class="input-field" placeholder="Password" required>
+                    <i class="input-icon">🔒</i>
+                </div>
+                
+                <button type="submit" class="btn">Register</button>
+            </form>
+            
+            <div class="login-link">
+                Already have an account? <a href="/login">Login</a>
+            </div>
+        </div>
+    </div>
+    <script src = "/javascripts/register.js"></script>
+</body>
+</html>

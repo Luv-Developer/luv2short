@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToShort - My URLs</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/allurls.css">
+    <link rel = "icon" type = "image/icon" href = "/images/url.png">
+</head>
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>LuvToShort</h1>
+            </div>
+            
+            <div class="user-info">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div>
+                    <div style="font-weight: 600;">Welcome, <%=  username  %></div>
+                    <div style="font-size: 0.9rem; color: rgba(255,255,255,0.7);">Premium Member</div>
+                </div>
+            </div>
+            
+            <div class="nav-buttons">
+                <a href = "/">
+                <button class="nav-btn">
+                    <i class="fas fa-home"></i> Home
+                </button>
+                </a>
+                <a href = "/shorturl">
+                <button class="nav-btn primary">
+                    <i class="fas fa-plus"></i> New URL
+                </button>
+                </a>
+                <a href = "/logout">
+                <button class="nav-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+                </a>
+            </div>
+        </header>
+        
+        <div class="stats-overview">
+            <div class="stat-card">
+                <i class="fas fa-link stat-icon"></i>
+                <div class="stat-value"><%= length  %></div>
+                <div class="stat-label">Total URLs</div>
+            </div>
+            
+            <div class="stat-card">
+                <i class="fas fa-mouse-pointer stat-icon"></i>
+                <div class="stat-value">100</div>
+                <div class="stat-label">Total Clicks</div>
+            </div>
+            
+            <div class="stat-card">
+                <i class="fas fa-chart-line stat-icon"></i>
+                <div class="stat-value">42</div>
+                <div class="stat-label">Clicks Today</div>
+            </div>
+            
+            <div class="stat-card">
+                <i class="fas fa-star stat-icon"></i>
+                <div class="stat-value">luv2short.cc/best</div>
+                <div class="stat-label">Most Popular</div>
+            </div>
+        </div>
+        
+        <div class="urls-section">
+            <div class="section-header">
+                <h2 class="section-title">My Short URLs</h2>
+                
+                <div class="search-filter">
+                    <div class="search-box">
+                        <input type="text" class="search-input" placeholder="Search URLs..." id="searchInput">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div class="urls-grid" id="urlsGrid">
+                <% urls.forEach((url)=>{   %>
+
+                <div class="url-card" style="animation-delay: 0s">
+                    <div class="url-header">
+                        <div class="url-info">
+                            <div class="short-url"><%= headers %>/<%=  url.shorturl    %></div>
+                            <div class="original-url"><%= url.originalurl   %></div>
+                            <div class="url-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-calendar meta-icon"></i>
+                                    <span>Created: <%=  url.date    %></span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-circle url-status-active"></i>
+                                    <span>Active</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="url-actions">
+                            <button class="action-btn copy" data-url="<%=headers%>/<%=  url.shorturl  %>">
+                                <i class="fas fa-copy"></i> Copy
+                            </button>
+                            <a href = "/delete/<%= url.shorturl  %>">
+                            <button class="action-btn delete">
+                                <i class="fas fa-trash"></i> Delete
+                            </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+             <%   })   %>
+            <div class="pagination">
+            </div>
+        </div>
+    </div>
+    <script src = "/javascripts/allurls.js"></script>
+</body>
+</html>

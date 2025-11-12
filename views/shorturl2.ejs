@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToShort - Your Short URL</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/shorturl2.css">
+    <link rel = "icon" type = "image/icon" href = "/images/url.png">
+</head>
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>LuvToShort</h1>
+                <p class="tagline">Your beautiful short URL is ready!</p>
+            </div>
+        </header>
+        
+        <div class="success-card">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            
+            <h2 class="success-title">URL Successfully Shortened!</h2>
+            <p class="success-message">Your long URL has been transformed into a beautiful, shareable short link.</p>
+            
+            <div class="url-display">
+                <div class="original-url" id="originalUrl">
+                    <%=   originalurl   %>
+                </div>
+                
+                <div class="url-arrow">
+                    <i class="fas fa-long-arrow-alt-down"></i>
+                </div>
+                
+                <div class="short-url-container">
+                    <div class="short-url" id="shortUrl"><%=headers%>/<%=   path    %></div>
+                    <button class="copy-btn" id="copyBtn">
+                        <i class="fas fa-copy"></i> Copy URL
+                    </button>
+                </div>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">Clicks Today</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">10</div>
+                    <div class="stat-label">Total Clicks</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">New</div>
+                    <div class="stat-label">URL Status</div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <a href = "/shorturl">
+                <button class="action-btn" id="newUrlBtn">
+                    <i class="fas fa-plus"></i> Create Another
+                </button>
+                </a>
+
+            </div>
+        </div>
+        
+        <div class="navigation">
+            <a href="/" class="nav-btn">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="/profile" class="nav-btn">
+                <i class="fas fa-user"></i> Profile
+            </a>
+            <a href="/all/urls" class="nav-btn">
+                <i class="fas fa-link"></i> My URLs
+            </a>
+        </div>
+    </div>
+    <script src = "/javascripts/shorturl2.js"></script>
+</body>
+</html>

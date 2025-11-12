@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToShort - Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/home.css">
+    <link rel = "icon" type = "image/icon" href = "/images/url.png">
+</head>
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>LuvToShort</h1>
+            </div>
+            
+            <div class="nav-buttons">
+                <a href = "/register">
+                <button class="nav-btn" id="registerBtn">
+                    <i class="fas fa-user-plus"></i> Register
+                </button>
+                </a>
+                <a href = "/login">
+                <button class="nav-btn" id="loginBtn">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+                </a>
+                <a href = "/profile">
+                <button class="nav-btn" id="profileBtn">
+                    <i class="fas fa-user"></i> Profile
+                </button>
+                </a>
+                <a href = "/shorturl">
+                <button class="nav-btn primary" id="shortUrlBtn">
+                    <i class="fas fa-link"></i> Short the URL
+                </button>
+                </a>
+            </div>
+        </header>
+        
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Shorten URLs in Style</h2>
+                <p>LuvToShort is the most beautiful and efficient URL shortener on the web. Transform long, messy links into short, memorable URLs with our sleek, animated interface.</p>
+                <p>Track your links, customize your URLs, and share with confidence. Join thousands of users who love shortening their links with LuvToShort.</p>
+                
+                <div class="cta-buttons" style="justify-content: flex-start; margin-top: 30px;">
+                    <a href = "/shorturl">
+                    <button class="nav-btn primary" id="heroShortBtn">
+                        <i class="fas fa-rocket"></i> Get Started
+                    </button>
+                    </a>
+
+                    <a href = "/all/urls">
+                    <button class="nav-btn">
+                       All URLS
+                    </button>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-container">
+                    <i class="fas fa-link icon-large"></i>
+                    <div class="url-demo">
+                        <div class="long-url">https://www.example.com/very-long-url-that-needs-to-be-shortened</div>
+                        <div class="short-url">luv2short.cc/xyZ12</div>
+                    </div>
+                    <p>Beautiful, short, and shareable URLs</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="features">
+            <h2 class="section-title">Why Choose LuvToShort?</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-bolt feature-icon"></i>
+                    <h3>Lightning Fast</h3>
+                    <p>Generate short URLs in milliseconds with our optimized infrastructure. No waiting, just instant results.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-chart-line feature-icon"></i>
+                    <h3>Analytics</h3>
+                    <p>Track clicks, geographic data, and referral sources for all your shortened links.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-palette feature-icon"></i>
+                    <h3>Customizable</h3>
+                    <p>Personalize your short URLs with custom slugs and branded domains for a professional touch.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt feature-icon"></i>
+                    <h3>Secure & Reliable</h3>
+                    <p>Enterprise-grade security with 99.9% uptime guarantee. Your links are always accessible.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="cta">
+            <h2>Ready to Shorten Your URLs?</h2>
+            <div class="cta-buttons">
+                <a href = "/register">
+                <button class="nav-btn primary" id="ctaRegisterBtn">
+                    <i class="fas fa-user-plus"></i> Register Now
+                </button>
+                </a>
+                
+                <a href = "/shorturl">
+                <button class="nav-btn" id="ctaShortBtn">
+                    <i class="fas fa-link"></i> Short a URL
+                </button>
+                </a>
+            </div>
+        </section>
+        
+        <footer>
+            <p>&copy; 2025 LuvToShort. All rights reserved. | Beautiful URL Shortening Experience</p>
+        </footer>
+    </div>
+    <script src = "/javascripts/home.js"></script>
+</body>
+</html>

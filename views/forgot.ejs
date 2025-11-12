@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToShort - Forgot Password</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/forgot.css">
+    <link rel = "icon" type = "image/icon" href = "/images/url.png">
+</head>
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+    
+    <div class="container">
+        <div class="card">
+            <div class="logo">
+                <h1>LuvToShort</h1>
+            </div>
+            
+            <div class="icon-container">
+                <i class="fas fa-key"></i>
+            </div>
+            
+            <h2 style="margin-bottom: 15px; font-weight: 600;">Reset Your Password</h2>
+            
+            <p class="description">
+                Enter your email address and we'll send you a link to reset your password.
+            </p>
+            
+            <form action = "/forgot" method = "post" id="forgotPasswordForm">
+                <div class="input-group">
+                    <input name = "email" type="email" class="input-field" placeholder="Enter your email address" required>
+                    <i class="input-icon fas fa-envelope"></i>
+                </div>
+                
+                <button type="submit" class="btn">
+                    <i class="fas fa-paper-plane" style="margin-right: 8px;"></i> Send
+                </button>
+            </form>
+            
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle"></i>
+                <h3>Password send!</h3>
+                <p>We've sent a password to your email. Please check your inbox.</p>
+            </div>
+            
+            <div class="back-link">
+                <a href="/login"><i class="fas fa-arrow-left"></i> Back to Login</a>
+            </div>
+        </div>
+    </div>
+    <script src = "/javascripts/forgot.js"></script>
+</body>
+</html>

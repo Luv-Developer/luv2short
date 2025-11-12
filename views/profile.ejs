@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToShort - Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/profile.css">
+    <link rel = "icon" type = "image/icon" href = "/images/url.png">
+</head>
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+    
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="logo">
+                    <h1>LuvToShort</h1>
+                </div>
+                
+                <div class="nav-buttons">
+                    <a href = "/">
+                    <button class="nav-btn home">
+                        <i class="fas fa-home"></i> Home
+                    </button>
+                    </a>
+                    <a href = "/logout">
+                    <button class="nav-btn logout">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </button>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="profile-content">
+                <div class="avatar-container">
+                    <div class="avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                
+                <div class="welcome-text">
+                    <h2>Welcome <%=  username %></h2>
+                    <p>We're thrilled to have you here. Explore your profile, check your stats, and make the most of your LuvToShort experience.</p>
+                </div>
+                
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-value"><%=  length  %></div>
+                        <div class="stat-label">Links Created</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">4.5</div>
+                        <div class="stat-label">App Rating</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">89%</div>
+                        <div class="stat-label">Engagement</div>
+                    </div>
+                </div>
+                <br><br>
+                    <a href = "/all/urls">
+                    <button class="nav-btn">
+                       Your URLS
+                    </button>
+                    </a>
+            </div>
+        </div>
+    </div>
+    <script src = "/javascripts/profile.js"></script>
+</body>
+</html>
